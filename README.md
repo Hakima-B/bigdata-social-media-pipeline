@@ -102,4 +102,4 @@ docker compose down -v
 ```
 
 ---
-Projet réalisé par **Hakima Bakraoui** dans le cadre du cours « Données massives et architectures distribuées » (Université de Lorraine, 2025-2026).
+Projet réalisé par **Hakima Bakraoui** dans le cadre du cours «architectures distribuées » (Université de Lorraine, 2025-2026).
